@@ -12,7 +12,10 @@ endif()
 project ("Queue")
 
 # Add source to this project's executable.
-add_executable (Queue "Queue.cpp" "Queue.h")
+#add_executable (Queue "Queue.cpp" "Queue.h" "QueueClass.cpp")
+#add_executable (Queue "QueueClass.cpp" "QueueTemplateClass.cpp")
+#add_executable (Queue "QueueTemplateClass.cpp" "CircularQueue.cpp")
+add_executable (Queue "CircularQueue.cpp")
 
 if (CMAKE_VERSION VERSION_GREATER 3.12)
   set_property(TARGET Queue PROPERTY CXX_STANDARD 20)
