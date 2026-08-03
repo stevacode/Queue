@@ -104,14 +104,15 @@ void Display()
 
 int main()
 {
-	enqueueFront(10);
-	enqueueRear(20);
-	enqueueFront(5);
-	enqueueRear(25);
+	enqueueRear(10);
+	enqueueRear(9);
+	enqueueRear(6);
+	enqueueRear(4);
+	enqueueRear(12);
+	enqueueRear(8);
 	Display();
 	dequeueFront();
 	Display();
-
 
 	return 0;
 }

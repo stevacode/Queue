@@ -17,7 +17,8 @@ project ("Queue")
 #add_executable (Queue "QueueTemplateClass.cpp" "CircularQueue.cpp")
 #add_executable (Queue "CircularQueue.cpp" "QueueLinkedList.cpp")
 #add_executable (Queue "QueueLinkedList.cpp" "DEQueue.cpp")
-add_executable (Queue "DEQueue.cpp")
+add_executable (Queue "DEQueue.cpp" "PriorityQueue.cpp")
+
 
 if (CMAKE_VERSION VERSION_GREATER 3.12)
   set_property(TARGET Queue PROPERTY CXX_STANDARD 20)
