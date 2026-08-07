@@ -17,7 +17,8 @@ project ("Queue")
 #add_executable (Queue "QueueTemplateClass.cpp" "CircularQueue.cpp")
 #add_executable (Queue "CircularQueue.cpp" "QueueLinkedList.cpp")
 #add_executable (Queue "QueueLinkedList.cpp" "DEQueue.cpp")
-add_executable (Queue "DEQueue.cpp" "PriorityQueue.cpp")
+#add_executable (Queue "DEQueue.cpp" "PriorityQueue.cpp" "QueueUsing2Stacks.cpp")
+add_executable (Queue "QueueUsing2Stacks.cpp")
 
 
 if (CMAKE_VERSION VERSION_GREATER 3.12)
